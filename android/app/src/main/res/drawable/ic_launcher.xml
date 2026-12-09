@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EdgeBridge icon: dark tile, mint "edge" bar, three dots crossing over, violet phone.
+     Same artwork as the PC app (pc-agent/branding.py). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#0A0E14"
+        android:pathData="M25,0h58a25,25 0 0 1 25,25v58a25,25 0 0 1 -25,25h-58a25,25 0 0 1 -25,-25v-58a25,25 0 0 1 25,-25z" />
+
+    <!-- the edge -->
+    <path
+        android:fillColor="#5CF2C0"
+        android:pathData="M23,26a5,5 0 0 1 5,5v46a5,5 0 0 1 -10,0v-46a5,5 0 0 1 5,-5z" />
+
+    <!-- three dots crossing over -->
+    <path
+        android:fillColor="#5CF2C0"
+        android:pathData="M43.2,54m-2.2,0a2.2,2.2 0 1,1 4.4,0a2.2,2.2 0 1,1 -4.4,0" />
+    <path
+        android:fillColor="#7DD3E0"
+        android:pathData="M53.5,54m-3.1,0a3.1,3.1 0 1,1 6.2,0a3.1,3.1 0 1,1 -6.2,0" />
+    <path
+        android:fillColor="#9B8CFF"
+        android:pathData="M63.7,54m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+
+    <!-- the phone -->
+    <path
+        android:strokeColor="#9B8CFF"
+        android:strokeWidth="3.4"
+        android:pathData="M76,36h5a4.5,4.5 0 0 1 4.5,4.5v27a4.5,4.5 0 0 1 -4.5,4.5h-5a4.5,4.5 0 0 1 -4.5,-4.5v-27a4.5,4.5 0 0 1 4.5,-4.5z" />
+    <path
+        android:fillColor="#9B8CFF"
+        android:pathData="M76.5,68.6h5.4a0.8,0.8 0 0 1 0.8,0.8v0a0.8,0.8 0 0 1 -0.8,0.8h-5.4a0.8,0.8 0 0 1 -0.8,-0.8v0a0.8,0.8 0 0 1 0.8,-0.8z" />
+</vector>

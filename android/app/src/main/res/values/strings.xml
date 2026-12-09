@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeBridge</string>
+    <string name="service_description">Lets your PC move a cursor on this phone, tap, scroll and type. Only a paired PC on your network can send input.</string>
+</resources>

@@ -1,0 +1,38 @@
+# Release signing keys must never be committed.
+*.jks
+*.keystore
+
+# Local build outputs.
+/pc-agent/build/
+/pc-agent/dist/
+/pc-agent/*.spec
+/android/.gradle/
+/android/local.properties
+/android/build/
+/android/app/build/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.idea/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Local EdgeBridge configuration
+.edgebridge.json
+
+# Generated at build time
+/pc-agent/_version.py
+/dist/
+/build/
