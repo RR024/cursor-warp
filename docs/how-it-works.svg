@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="t d">
+  <title id="t">How EdgeBridge works</title>
+  <desc id="d">Three steps: push the cursor to the PC's right edge, control crosses to the phone, push past the phone's left edge to return.</desc>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5CF2C0"/>
+      <stop offset="1" stop-color="#9B8CFF"/>
+    </linearGradient>
+    <g id="mon">
+      <rect width="100" height="62" rx="9" fill="#0B1018" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="10" cy="9" r="2" fill="#2C384D"/><circle cx="17" cy="9" r="2" fill="#2C384D"/><circle cx="24" cy="9" r="2" fill="#2C384D"/>
+      <rect x="42" y="62" width="16" height="9" rx="2" fill="#2C384D"/>
+      <rect x="28" y="70" width="44" height="6" rx="3" fill="#2C384D"/>
+    </g>
+    <g id="phone">
+      <rect width="46" height="86" rx="11" fill="#0B1018" stroke="currentColor" stroke-width="2.5"/>
+      <rect x="16" y="7" width="14" height="3.5" rx="1.7" fill="#2C384D"/>
+      <rect x="15" y="77" width="16" height="3" rx="1.5" fill="#2C384D"/>
+    </g>
+    <polygon id="cur" points="0,0 0,17 4.5,13 7.5,20 10.5,18.7 7.6,12 13,12" fill="#E7EBF3"/>
+  </defs>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <!-- card 1 -->
+    <rect x="20" y="10" width="390" height="310" rx="22" fill="#0F1522" stroke="#1E2837" stroke-width="1.5"/>
+    <circle cx="62" cy="52" r="17" fill="#5CF2C0"/><text x="62" y="58.5" text-anchor="middle" font-size="19" font-weight="800" fill="#04110C">1</text>
+    <g transform="translate(95,52)" color="#5CF2C0"><use href="#mon"/>
+      <rect x="95" y="8" width="7" height="46" rx="3.5" fill="#5CF2C0">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <use href="#cur" x="64" y="22"><animateTransform attributeName="transform" type="translate" values="0 0;20 0;0 0" dur="1.8s" repeatCount="indefinite"/></use>
+    </g>
+    <g transform="translate(250,56)" color="#2C384D"><use href="#phone"/></g>
+    <text x="52" y="210" font-size="28" font-weight="800" fill="#E7EBF3">Push</text>
+    <text x="52" y="248" font-size="18" fill="#8B96A9">Move the cursor to the right edge</text>
+    <text x="52" y="274" font-size="18" fill="#8B96A9">of your PC screen.</text>
+
+    <!-- card 2 -->
+    <rect x="445" y="10" width="390" height="310" rx="22" fill="#0F1522" stroke="#1E2837" stroke-width="1.5"/>
+    <circle cx="487" cy="52" r="17" fill="url(#brand)"/><text x="487" y="58.5" text-anchor="middle" font-size="19" font-weight="800" fill="#04110C">2</text>
+    <g transform="translate(520,52)" color="#2C384D"><use href="#mon"/></g>
+    <g fill="#5CF2C0">
+      <circle cx="630" cy="86" r="4.5" opacity="0"><animate attributeName="cx" values="630;690" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="630" cy="86" r="4.5" opacity="0" fill="#9B8CFF"><animate attributeName="cx" values="630;690" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(700,50)" color="#9B8CFF"><use href="#phone"/>
+      <circle cx="12" cy="42" r="4" fill="#9B8CFF"/>
+    </g>
+    <text x="477" y="210" font-size="28" font-weight="800" fill="#E7EBF3">Cross</text>
+    <text x="477" y="248" font-size="18" fill="#8B96A9">Control hops to the phone at the same</text>
+    <text x="477" y="274" font-size="18" fill="#8B96A9">height. Your keyboard follows.</text>
+
+    <!-- card 3 -->
+    <rect x="870" y="10" width="390" height="310" rx="22" fill="#0F1522" stroke="#1E2837" stroke-width="1.5"/>
+    <circle cx="912" cy="52" r="17" fill="#9B8CFF"/><text x="912" y="58.5" text-anchor="middle" font-size="19" font-weight="800" fill="#10092E">3</text>
+    <g transform="translate(945,52)" color="#5CF2C0"><use href="#mon"/></g>
+    <g>
+      <circle cx="1090" cy="86" r="4.5" opacity="0" fill="#5CF2C0"><animate attributeName="cx" values="1090;1050" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="86" r="4.5" opacity="0" fill="#7DD3E0"><animate attributeName="cx" values="1090;1050" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(1100,50)" color="#9B8CFF"><use href="#phone"/>
+      <rect x="-5" y="12" width="6" height="62" rx="3" fill="#9B8CFF">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="902" y="210" font-size="28" font-weight="800" fill="#E7EBF3">Return</text>
+    <text x="902" y="248" font-size="18" fill="#8B96A9">Push past the phone's left edge, or</text>
+    <text x="902" y="274" font-size="18" fill="#8B96A9">press Ctrl+Shift+Esc on the PC.</text>
+  </g>
+</svg>
